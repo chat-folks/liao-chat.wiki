@@ -1,5 +1,5 @@
 # Synchronicity vs Ephemerality
 
-#Competitive Research
+# Competitive Research
 
 ﻿﻿
